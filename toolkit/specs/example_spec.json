@@ -1,0 +1,73 @@
+{
+ "title": [
+  "GTA 6",
+  "5 FREE THINGS",
+  "IN CHAPTER 1"
+ ],
+ "kicker": "Most players drive right past #3",
+ "header": "CHAPTER 1 FREEBIES",
+ "scenes": [
+  {
+   "num": 1,
+   "gx": -6300,
+   "gy": -6450,
+   "head": "FREE HELICOPTER + SEAPLANE",
+   "body": "Southwind, next to Mile Zero Air Station. A Maverick sits on the east dock of the boatworks lot, and Dodo seaplanes are in the hangar.",
+   "badge": "rep",
+   "src": "PC Gamer"
+  },
+  {
+   "num": 2,
+   "gx": -3700,
+   "gy": -6520,
+   "head": "FREE SILENCED PISTOL",
+   "body": "Fly east from that helipad to the farthest island. Scan the Derelict Spy Vessel with WAiNK and open the compartment aboard. You keep it.",
+   "badge": "rep",
+   "src": "Game Rant"
+  },
+  {
+   "num": 3,
+   "gx": -2290,
+   "gy": -5460,
+   "head": "$1,361 IN A VENT",
+   "body": "Three Sheets Liquor, Key Lento. Ask about the bird noises, clear the back room, then ask the parrot \"Where's the cash?\" Check the vent behind the generator.",
+   "badge": "rep",
+   "src": "Game Rant"
+  },
+  {
+   "num": 4,
+   "gx": -2650,
+   "gy": 6720,
+   "head": "FREE SNIPER RIFLE",
+   "body": "The lookout east of Kalaga Reservoir. A Twin's Laird 350 is waiting, plus a magazine on the ladder.",
+   "badge": "rep",
+   "src": "Push Square"
+  },
+  {
+   "num": 5,
+   "gx": -3430,
+   "gy": 6371,
+   "head": "FREE PARACHUTE",
+   "body": "Land on Mount Kalaga's tallest peak and grab it. Then jump off.",
+   "badge": "rep",
+   "src": "PC Gamer"
+  }
+ ],
+ "outro": [
+  "SPEND IT EARLY",
+  "Most Chapter 1 cash disappears when Tourist Trap starts. Guns you buy stay with you.",
+  "Follow @iiimrkz for daily GTA 6 secrets"
+ ],
+ "voice": "am_adam",
+ "narration": {
+  "intro": "Five free things in GTA 6's first chapter. Most players drive right past number three.",
+  "scenes": [
+   "Number one. A free helicopter and seaplane. Head to Southwind, right next to the military base. The chopper's sitting on the east dock.",
+   "Number two. A silenced pistol. Fly east to the farthest island, find the derelict spy boat, and open the compartment. It's yours for good.",
+   "Number three. Over thirteen hundred bucks in a vent. At Three Sheets Liquor, ask about the bird noises, clear the back room, then ask the parrot where the cash is.",
+   "Number four. A free sniper rifle, waiting at the lookout east of Kalaga Reservoir.",
+   "Number five. A free parachute, right on top of Mount Kalaga's tallest peak."
+  ],
+  "outro": "And spend your chapter one cash early, because most of it disappears. Follow for more GTA 6 secrets."
+ }
+}

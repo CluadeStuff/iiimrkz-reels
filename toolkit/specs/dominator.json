@@ -1,0 +1,18 @@
+{
+ "id": "dominator",
+ "alert": true,
+ "title": {"lines": ["PLAYERS ARE", "LOSING", "THIS CAR"], "hi": [1], "kicker": "GTA 6 · ULTIMATE EDITION", "kicker_emoji": "⏳", "alert": true, "side_emoji": "🚨", "y": 470},
+ "beats": [
+  {"type": "title", "say": "Players are losing this GTA 6 car, just by waiting too long."},
+  {"type": "tease", "say": "Get it before it's gone. Wait till you see what it unlocks.", "text": ["WAIT TILL YOU SEE", "WHAT IT UNLOCKS"], "emoji": "🔑"},
+  {"type": "map", "say": "Ultimate Edition, chapter two. Wyman stops you near the Starlet Motel.", "gx": -5355, "gy": 3462, "label": "STARLET MOTEL", "badge": "rep",
+   "chips": [{"emoji": "⭐", "text": "ULTIMATE EDITION", "on": "Ultimate"}, {"emoji": "📖", "text": "CHAPTER 2", "on": "chapter"}, {"emoji": "🧔", "text": "WYMAN STOPS YOU", "on": "Wyman"}]},
+  {"type": "map", "say": "Race at the Thrillbilly Mud Club. Rent a bike, and just don't finish last.", "gx": -4007, "gy": 4756, "label": "THRILLBILLY MUD CLUB", "badge": "rep",
+   "chips": [{"emoji": "👕", "text": "RACING OUTFIT FOR BOTH", "on": "Race"}, {"emoji": "🏍️", "text": "RENT A BIKE · $250", "on": "Rent"}, {"emoji": "🏁", "text": "DON'T FINISH LAST", "on": "last"}]},
+  {"type": "map", "say": "Then grab the sixty-seven Dominator buggy at Paradise Garage. Fast.", "gx": -4088, "gy": -2424, "label": "PARADISE GARAGE", "badge": "off",
+   "chips": [{"emoji": "🚙", "text": "'67 DOMINATOR BUGGY", "on": "Dominator"}], "stamp": {"text": "DON'T WAIT", "emoji": "⏳", "on": "Fast"}},
+  {"type": "reward", "say": "It starts Wyman's classic car hunt, and one finished Riata sells for about twenty grand.", "head": "THE UNLOCK", "amount": 20000, "count_on": "twenty", "count_dur": 1.0,
+   "money_note": "ONE FINISHED RIATA", "item": {"text": "WYMAN'S CLASSIC CAR HUNT", "emoji": "🔧", "on": "starts"}, "hold": 0.9},
+  {"type": "cta", "say": "Send this to the friend who never picks up their cars. Follow for more.", "share": "SEND THIS", "share2": "TO A FRIEND", "follow_why": "NEW GTA 6 SECRETS EVERY DAY"}
+ ]
+}

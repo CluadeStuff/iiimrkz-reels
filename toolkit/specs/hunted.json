@@ -1,0 +1,152 @@
+{
+ "id": "hunted",
+ "alert": true,
+ "title": {
+  "lines": [
+   "YOU GET",
+   "HUNTED",
+   "IN GTA 6"
+  ],
+  "hi": [
+   1
+  ],
+  "kicker": "SECRET EVENT",
+  "kicker_emoji": "🎯",
+  "alert": true,
+  "side_emoji": "🚨",
+  "y": 470
+ },
+ "beats": [
+  {
+   "type": "title",
+   "say": "You can get kidnapped and hunted in GTA 6."
+  },
+  {
+   "type": "tease",
+   "say": "Survive, and you get paid. Big.",
+   "text": [
+    "REWARD",
+    "AT THE END"
+   ],
+   "emoji": "💰"
+  },
+  {
+   "type": "map",
+   "say": "Help a woman load a couch in Vice City, and she knocks you out.",
+   "pan": [
+    [
+     -200,
+     300,
+     0.13
+    ],
+    [
+     -200,
+     300,
+     0.22
+    ]
+   ],
+   "label": "VICE CITY",
+   "badge": "rep",
+   "chips": [
+    {
+     "emoji": "🛋️",
+     "text": "HELP THE COUCH LADY",
+     "on": "couch"
+    }
+   ],
+   "ko": "knocks"
+  },
+  {
+   "type": "map",
+   "say": "Or take a boat to Hyde Island, way up north, alone.",
+   "pan": [
+    [
+     -3300,
+     6600,
+     0.11
+    ],
+    [
+     -2600,
+     8800,
+     0.09
+    ]
+   ],
+   "label": "HYDE ISLAND",
+   "arrow": true,
+   "badge": "rep",
+   "chips": [
+    {
+     "emoji": "🚤",
+     "text": "BOAT IN · NO ROADS",
+     "on": "boat"
+    },
+    {
+     "emoji": "👤",
+     "text": "GO ALONE",
+     "on": "alone"
+    }
+   ]
+  },
+  {
+   "type": "container",
+   "say": "You wake up in a container. Guns gone. Bomb collar on.",
+   "count_from": 10,
+   "chips": [
+    {
+     "emoji": "❌",
+     "text": "GUNS GONE",
+     "on": "Guns"
+    },
+    {
+     "emoji": "💣",
+     "text": "EXPLOSIVE COLLAR",
+     "on": "collar"
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "say": "Grab the shotgun first. Blast his legs. Finish him.",
+   "slams": [
+    {
+     "text": "SHOTGUN FIRST",
+     "on": "shotgun"
+    },
+    {
+     "text": "BLAST HIS LEGS",
+     "on": "Blast",
+     "emoji": "💥"
+    },
+    {
+     "text": "FINISH HIM",
+     "on": "Finish",
+     "emoji": "☠️"
+    }
+   ],
+   "nocap": true
+  },
+  {
+   "type": "reward",
+   "say": "Then escape through the boathouse for thirty grand, and a camo sniper rifle.",
+   "head": "THE REWARD",
+   "amount": 30000,
+   "count_on": "thirty",
+   "count_dur": 1.0,
+   "money_note": "$15K CASH + $15K BUCKME",
+   "item": {
+    "text": "ISLAND POACHER FF-50",
+    "emoji": "🎯",
+    "on": "sniper",
+    "sub": "UNIQUE CAMO SNIPER RIFLE"
+   },
+   "hold": 0.9
+  },
+  {
+   "type": "cta",
+   "say": "Send this to the friend who'd help with the couch. Follow for more.",
+   "share": "SEND THIS",
+   "share2": "TO A FRIEND",
+   "follow_why": "NEW GTA 6 SECRETS EVERY DAY"
+  }
+ ]
+}

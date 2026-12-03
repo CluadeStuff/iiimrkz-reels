@@ -1,0 +1,20 @@
+{
+ "id": "gameplay_example",
+ "alert": true,
+ "title": {"lines": ["YOU GET", "HUNTED", "IN GTA 6"], "hi": [1], "kicker": "SECRET EVENT", "kicker_emoji": "🎯", "alert": true, "side_emoji": "🚨",
+           "clip": {"src": "clips/hunter_takedown.mp4", "start": 2.0}},
+ "beats": [
+  {"type": "title", "say": "You can get kidnapped and hunted in GTA 6."},
+  {"type": "tease", "say": "Survive, and you get paid. Big.", "text": ["REWARD", "AT THE END"], "emoji": "💰"},
+  {"type": "map", "say": "Help a woman load a couch in Vice City, and she knocks you out.", "gx": -200, "gy": 300, "label": "VICE CITY", "badge": "rep",
+   "clip": {"src": "clips/couch_lady.mp4", "start": 0, "audio": 0.3},
+   "chips": [{"emoji": "🛋️", "text": "HELP THE COUCH LADY", "on": "couch"}], "ko": "knocks"},
+  {"type": "container", "say": "You wake up in a container. Guns gone. Bomb collar on.", "clip": {"src": "clips/container.mp4", "start": 0},
+   "chips": [{"emoji": "❌", "text": "GUNS GONE", "on": "Guns"}, {"emoji": "💣", "text": "EXPLOSIVE COLLAR", "on": "collar"}]},
+  {"type": "fight", "say": "Grab the shotgun first. Blast his legs. Finish him.", "nocap": true, "clip": {"src": "clips/fight.mp4", "start": 0, "speed": 1.0},
+   "slams": [{"text": "SHOTGUN FIRST", "on": "shotgun"}, {"text": "BLAST HIS LEGS", "on": "Blast", "emoji": "💥"}, {"text": "FINISH HIM", "on": "Finish", "emoji": "☠️"}]},
+  {"type": "reward", "say": "Then escape through the boathouse for thirty grand, and a camo sniper rifle.", "head": "THE REWARD", "amount": 30000, "count_on": "thirty",
+   "clip": {"src": "clips/boathouse_bag.mp4", "start": 0}, "item": {"text": "ISLAND POACHER FF-50", "emoji": "🎯", "on": "sniper"}, "hold": 0.9},
+  {"type": "cta", "say": "Send this to the friend who'd help with the couch. Follow for more."}
+ ]
+}

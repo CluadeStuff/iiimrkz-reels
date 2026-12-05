@@ -24,6 +24,8 @@ no map credit in captions (a tiny, faint one in the video is fine).
 - **Gameplay mode:** add `"clip": {"src": "clips/x.mp4", "start": 0, "speed": 1, "x": 0.5, "zoom": 1, "audio": 0.35}` to any beat (or to `title` for a reward-first hook).
   The clip fills the screen (center-cropped to 9:16), map beats show a corner minimap with the pin, and game sound plays low under the narrator.
   Paths are relative to the spec file.
+- Optional per beat (Dec 5, 2026): `"dim": 0-255` sets how dark the gameplay is under that beat, and `"light": true` drops the rays/glow so the gameplay stays visible (tease, fight, reward). `title` also takes `"dim"`. Defaults are unchanged.
+- Screen recordings of an already-edited video: build a clean 9:16 "plate" first (crop the gameplay band above the old captions, blurred copy behind it), then point every clip at the plate with `"audio": 0`. See `specs/fast_furious_gameplay.json`.
 
 ## Setup (fresh session)
 1. `pip install kokoro-onnx soundfile --break-system-packages`; download `kokoro-v1.0.int8.onnx` and `voices-v1.0.bin` from

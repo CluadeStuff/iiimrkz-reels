@@ -1,0 +1,231 @@
+{
+ "id": "fast_furious_cars",
+ "alert": true,
+ "title": {
+  "lines": [
+   "FAST & FURIOUS",
+   "CARS",
+   "IN GTA 6"
+  ],
+  "hi": [
+   1
+  ],
+  "kicker": "ALL 3 ARE FREE",
+  "kicker_emoji": "🏁",
+  "alert": false,
+  "side_emoji": "🚨",
+  "y": 470,
+  "clip": {
+   "src": "plate.mp4",
+   "start": 41.4,
+   "audio": 0
+  },
+  "dim": 70
+ },
+ "beats": [
+  {
+   "type": "title",
+   "say": "You can steal every Fast and Furious car in GTA 6, and keep them for free."
+  },
+  {
+   "type": "tease",
+   "say": "Most people drive right past them. And number three is behind a locked door.",
+   "text": [
+    "#3 IS BEHIND",
+    "A LOCKED DOOR"
+   ],
+   "emoji": "🏎️",
+   "clip": {
+    "src": "plate.mp4",
+    "start": 30.0,
+    "audio": 0
+   },
+   "dim": 120
+  },
+  {
+   "type": "map",
+   "say": "Number one. Dom's Charger. In Grayson, behind the old wooden house by the train tracks.",
+   "label": "DOM'S CHARGER",
+   "cap_y": 1530,
+   "clip": {
+    "src": "plate.mp4",
+    "start": 9.4,
+    "audio": 0
+   },
+   "chips": [
+    {
+     "emoji": "📍",
+     "text": "GRAYSON, LUMMOX COUNTY",
+     "on": "Grayson"
+    },
+    {
+     "emoji": "🛤️",
+     "text": "BY THE TRAIN TRACKS",
+     "on": "tracks"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "say": "It's rusted out, but look at that supercharger. Just get in and drive it away.",
+   "label": "LOOK AT THAT ENGINE",
+   "cap_y": 1530,
+   "clip": {
+    "src": "plate.mp4",
+    "start": 14.6,
+    "audio": 0
+   },
+   "stamp": {
+    "text": "100% FREE",
+    "emoji": "💸",
+    "on": "drive"
+   }
+  },
+  {
+   "type": "map",
+   "say": "Hit a Pay and Spray, paint it black, and that's Dom's car.",
+   "label": "PAINT IT BLACK",
+   "cap_y": 1530,
+   "clip": {
+    "src": "plate.mp4",
+    "start": 18.3,
+    "audio": 0
+   },
+   "chips": [
+    {
+     "emoji": "🎨",
+     "text": "PAY 'N' SPRAY",
+     "on": "Spray"
+    }
+   ],
+   "stamp": {
+    "text": "DOM'S CAR",
+    "emoji": "✅",
+    "on": "Dom's"
+   }
+  },
+  {
+   "type": "map",
+   "say": "Number two. Brian's Skyline, parked at a mansion on Starfish Island.",
+   "label": "BRIAN'S SKYLINE",
+   "gx": 850,
+   "gy": 560,
+   "cap_y": 1530,
+   "clip": {
+    "src": "plate.mp4",
+    "start": 22.0,
+    "audio": 0
+   },
+   "chips": [
+    {
+     "emoji": "📍",
+     "text": "STARFISH ISLAND MANSION",
+     "on": "Starfish"
+    }
+   ]
+  },
+  {
+   "type": "fight",
+   "say": "Go at night, wear a mask, because the second you drive out, the cops are coming.",
+   "nocap": true,
+   "clip": {
+    "src": "plate.mp4",
+    "start": 26.6,
+    "audio": 0
+   },
+   "slams": [
+    {
+     "text": "GO AT NIGHT",
+     "on": "night",
+     "emoji": "🌙"
+    },
+    {
+     "text": "WEAR A MASK",
+     "on": "mask",
+     "emoji": "🎭"
+    },
+    {
+     "text": "COPS INCOMING",
+     "on": "cops",
+     "emoji": "🚨"
+    }
+   ],
+   "light": true,
+   "dim": 45
+  },
+  {
+   "type": "map",
+   "say": "But number three is the best one. A locked garage on Vespucci Island.",
+   "label": "VESPUCCI ISLAND",
+   "gx": 560,
+   "gy": 1290,
+   "stamp": {
+    "text": "LOCKED",
+    "emoji": "🔒",
+    "on": "locked"
+   }
+  },
+  {
+   "type": "fight",
+   "say": "Jump the gate, go around the side, and snap gun this door.",
+   "nocap": true,
+   "clip": {
+    "src": "plate.mp4",
+    "start": 35.6,
+    "audio": 0
+   },
+   "slams": [
+    {
+     "text": "JUMP THE GATE",
+     "on": "Jump"
+    },
+    {
+     "text": "GO AROUND THE SIDE",
+     "on": "around"
+    },
+    {
+     "text": "SNAP GUN THE DOOR",
+     "on": "snap",
+     "emoji": "🔓"
+    }
+   ],
+   "light": true,
+   "dim": 45
+  },
+  {
+   "type": "reward",
+   "say": "And there it is. Paul Walker's green Eclipse from the very first movie. No tracker, and it costs you zero dollars.",
+   "head": "THE PRICE",
+   "amount": 0,
+   "count_on": "zero",
+   "count_dur": 0.6,
+   "money_note": "NO TRACKER · YOURS TO KEEP",
+   "clip": {
+    "src": "plate.mp4",
+    "start": 39.8,
+    "audio": 0
+   },
+   "item": {
+    "text": "PAUL WALKER'S ECLIPSE",
+    "emoji": "💚",
+    "on": "Eclipse"
+   },
+   "hold": 0.8,
+   "light": true,
+   "dim": 35
+  },
+  {
+   "type": "cta",
+   "say": "Which one are you taking first? Comment it, send this to your car guy, and follow for more.",
+   "share": "SEND THIS",
+   "share2": "TO YOUR CAR GUY",
+   "follow_why": "NEW GTA 6 SECRETS EVERY DAY",
+   "clip": {
+    "src": "plate.mp4",
+    "start": 45.0,
+    "audio": 0
+   },
+   "dim": 110
+  }
+ ]
+}

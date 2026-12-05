@@ -496,7 +496,7 @@ def draw_title(b, t, u, ctx):
     else:
         fr = R.view(ctx['L3'], -4096, -4096, 2, ctx['STATE'][0], ctx['STATE'][1] + 600, ctx['s_over'] * (1.12 + .05 * lt)).convert('RGBA')
     fr.alpha_composite(ctx['VIG'])
-    fr.alpha_composite(Image.new('RGBA', (W, H), INK + (120,)))
+    fr.alpha_composite(Image.new('RGBA', (W, H), INK + (T.get('dim', 120),)))
     if T.get('alert'):
         pulse = .5 + .5 * math.sin(lt * 2 * math.pi * 1.6)
         g = ctx['RED_GLOW'].copy(); g.putalpha(g.getchannel('A').point(lambda v: int(v * (.45 + .55 * pulse)))); fr.alpha_composite(g)
@@ -522,10 +522,11 @@ def draw_title(b, t, u, ctx):
 
 def draw_tease(b, t, u, ctx):
     lt = t - b['t0']
-    fr = clip_bg(id(b), b['clip'], lt, b['dur'], 165) if b.get('clip') else ctx['DARK'].copy()
-    rays = ctx['RAYS_G'][int(lt * 20) % 8]
-    fr.alpha_composite(rays, ((W - rays.width) // 2, (H - rays.height) // 2 - 260))
-    fr.alpha_composite(ctx['GOLD_GLOW'])
+    fr = clip_bg(id(b), b['clip'], lt, b['dur'], b.get('dim', 165)) if b.get('clip') else ctx['DARK'].copy()
+    if not b.get('light'):
+        rays = ctx['RAYS_G'][int(lt * 20) % 8]
+        fr.alpha_composite(rays, ((W - rays.width) // 2, (H - rays.height) // 2 - 260))
+        fr.alpha_composite(ctx['GOLD_GLOW'])
     # mystery reward: blurred money + big question mark
     e = emoji(b.get('emoji', '💰'), 420)
     eb = e.filter(ImageFilter.GaussianBlur(16))
@@ -655,9 +656,10 @@ def draw_container(b, t, u, ctx):
 
 def draw_fight(b, t, u, ctx):
     lt = t - b['t0']
-    fr = clip_bg(id(b), b['clip'], lt, b['dur'], 110) if b.get('clip') else Image.new('RGBA', (W, H), (26, 4, 10, 255))
-    rays = ctx['RAYS_P'][int(lt * 30) % 8]; fr.alpha_composite(rays, ((W - rays.width) // 2, (H - rays.height) // 2 - 200))
-    fr.alpha_composite(ctx['RED_GLOW'])
+    fr = clip_bg(id(b), b['clip'], lt, b['dur'], b.get('dim', 110)) if b.get('clip') else Image.new('RGBA', (W, H), (26, 4, 10, 255))
+    if not b.get('light'):
+        rays = ctx['RAYS_P'][int(lt * 30) % 8]; fr.alpha_composite(rays, ((W - rays.width) // 2, (H - rays.height) // 2 - 200))
+        fr.alpha_composite(ctx['RED_GLOW'])
     cur = None
     for sl in b['slams']:
         if t >= sl['t']: cur = sl
@@ -680,10 +682,11 @@ def draw_fight(b, t, u, ctx):
 
 def draw_reward(b, t, u, ctx):
     lt = t - b['t0']
-    fr = clip_bg(id(b), b['clip'], lt, b['dur'], 165) if b.get('clip') else ctx['DARK'].copy()
-    rays = ctx['RAYS_G'][int(lt * 24) % 8]
-    fr.alpha_composite(rays, ((W - rays.width) // 2, (H - rays.height) // 2 - 300))
-    fr.alpha_composite(ctx['GOLD_GLOW'])
+    fr = clip_bg(id(b), b['clip'], lt, b['dur'], b.get('dim', 165)) if b.get('clip') else ctx['DARK'].copy()
+    if not b.get('light'):
+        rays = ctx['RAYS_G'][int(lt * 24) % 8]
+        fr.alpha_composite(rays, ((W - rays.width) // 2, (H - rays.height) // 2 - 300))
+        fr.alpha_composite(ctx['GOLD_GLOW'])
     # header
     hd = text_img(b.get('head', 'THE REWARD'), ANTON(120), stroke=12, shadow=10)
     put(fr, hd, W / 2, 300, back_out(lt / .25))
@@ -732,7 +735,7 @@ def draw_confetti(fr, dt):
 
 def draw_cta(b, t, u, ctx):
     lt = t - b['t0']
-    if b.get('clip'): fr = clip_bg(id(b), b['clip'], lt, b['dur'], 150)
+    if b.get('clip'): fr = clip_bg(id(b), b['clip'], lt, b['dur'], b.get('dim', 150))
     else:
         fr = R.view(ctx['L3'], -4096, -4096, 2, ctx['STATE'][0], ctx['STATE'][1] + 600, ctx['s_over'] * (1.15 - .04 * lt)).convert('RGBA')
         fr.alpha_composite(ctx['VIG']); fr.alpha_composite(Image.new('RGBA', (W, H), INK + (150,)))
